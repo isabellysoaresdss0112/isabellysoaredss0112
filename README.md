@@ -1,6 +1,4 @@
-# isabellysoaredss0112
-
-Olá! Eu sou a Isabelly 👋
+# Olá! Eu sou a Isabelly 👋
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas (ADS).
 
